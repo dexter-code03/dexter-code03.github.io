@@ -293,6 +293,9 @@ function App() {
                   <a href="https://github.com/dexter-code03/pm-ai-tool" target="_blank" rel="noreferrer" className="text-sm font-medium hover:text-[#00B9F5] flex items-center gap-1 transition-colors">
                     <Github size={16} /> GitHub
                   </a>
+                  <a href="https://pm-ai-tool-nah6.onrender.com" target="_blank" rel="noreferrer" className="text-sm font-medium hover:text-[#00B9F5] flex items-center gap-1 transition-colors">
+                    Live Demo
+                  </a>
                 </div>
               </div>
               <div className="lg:w-1/2 bg-[#111] border-l border-white/5 relative p-6 flex items-center justify-center min-h-[300px]">
