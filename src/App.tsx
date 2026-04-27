@@ -229,17 +229,17 @@ function App() {
             <motion.div variants={fadeIn} className="glass-panel rounded-3xl overflow-hidden flex flex-col lg:flex-row-reverse border border-white/10">
               <div className="lg:w-1/2 p-8 lg:p-12 flex flex-col justify-center">
                 <h3 className="text-2xl font-bold mb-2">Space Monkey</h3>
-                <p className="text-blue-500 mb-6 text-sm font-medium">Full-Stack Video Streaming Platform</p>
+                <p className="text-blue-500 mb-6 text-sm font-medium">Cinematic Movie & TV Discovery Platform</p>
                 <p className="text-gray-400 mb-6 leading-relaxed">
-                  Live streaming meets subscription billing. A production-ready platform with real RTMP ingest, Stripe subscriptions, and real-time analytics powered by the Vidking SDK.
+                  A high-performance Netflix-style entertainment platform built on Next.js 14. It interfaces directly with the TMDB API to deliver real-time cinematic content, watch providers, and trending metrics.
                 </p>
                 <ul className="space-y-2 mb-8 text-sm text-gray-300">
-                  <li className="flex items-center gap-2"><span className="text-blue-500">✓</span> OBS/Streamlabs RTMP ingest</li>
-                  <li className="flex items-center gap-2"><span className="text-blue-500">✓</span> Stripe recurring billing integration</li>
-                  <li className="flex items-center gap-2"><span className="text-blue-500">✓</span> SSE-powered real-time viewer analytics</li>
+                  <li className="flex items-center gap-2"><span className="text-blue-500">✓</span> Live TMDB Data Engine (Trending, Now Playing, Top 10)</li>
+                  <li className="flex items-center gap-2"><span className="text-blue-500">✓</span> Netflix-style UI with Framer Motion animations</li>
+                  <li className="flex items-center gap-2"><span className="text-blue-500">✓</span> Integrated Watch Providers & Streaming availability</li>
                 </ul>
                 <div className="flex flex-wrap gap-2 mb-6">
-                  {['Next.js 14', 'Node.js', 'PostgreSQL', 'Stripe', 'Vidking SDK'].map(t => (
+                  {['Next.js 14', 'React 18', 'Tailwind CSS', 'Framer Motion', 'TMDB API'].map(t => (
                     <span key={t} className="px-3 py-1 rounded-full bg-white/5 text-xs text-gray-300 border border-white/5">{t}</span>
                   ))}
                 </div>
